@@ -2,94 +2,72 @@
 
 ## Project Overview
 
-This project explores the reconstruction of the Higgs boson through its diphoton decay channel (H → γγ) using publicly available ATLAS 13 TeV collision data.
+This project investigates the reconstruction of the Higgs boson through its diphoton decay channel (H → γγ), using publicly available ATLAS 13 TeV Open Data.
 
-The analysis focuses on identifying photon candidates, applying selection criteria, reconstructing the diphoton invariant mass, modelling the background distribution and studying the possible signal contribution near the Higgs boson mass region.
+The analysis involves photon selection, diphoton invariant-mass reconstruction, background modelling, simulated signal comparison, statistical studies and robustness checks.
 
 ## Objectives
 
-- Explore and analyse ATLAS 13 TeV Open Data.
+- Explore ATLAS collision data.
 - Apply photon identification and selection criteria.
-- Reconstruct the diphoton invariant-mass distribution.
-- Study background distributions using mathematical models.
-- Compare observed data with simulated Higgs signal samples.
-- Perform exploratory and robustness studies.
+- Reconstruct the diphoton invariant-mass spectrum.
+- Fit and compare background models.
+- Study simulated Higgs signal samples.
+- Evaluate statistical uncertainties and selection robustness.
 
 ## Dataset
 
-The project uses the ATLAS diphoton dataset:
+The analysis uses ATLAS diphoton data from periods A, B, C and D.
 
-https://opendata.cern.ch/record/atlas-15006
+Dataset: https://opendata.cern.ch/record/atlas-15006
 
-Data periods A, B, C and D are included in the analysis.
-
-## Tools and Technologies
-
-- Python
-- Google Colab
-- Uproot
-- Awkward Array
-- NumPy
-- SciPy
-- Matplotlib
-- ROOT data format
+The ROOT files are accessed through the analysis notebook and are not included in this repository.
 
 ## Methodology
 
-The analysis follows these stages:
+1. Import and inspect the ROOT data.
+2. Apply photon identification and kinematic selections.
+3. Apply photon isolation requirements.
+4. Reconstruct the diphoton invariant mass.
+5. Combine the selected data periods.
+6. Fit exponential and power-law background models.
+7. Compare the observed spectrum with simulated Higgs signal samples.
+8. Perform statistical and robustness studies.
 
-1. Importing the required Python libraries.
-2. Accessing ATLAS ROOT data.
-3. Inspecting data branches and validating variables.
-4. Applying photon identification and kinematic selection.
-5. Applying isolation requirements.
-6. Reconstructing diphoton invariant mass.
-7. Combining data from different periods.
-8. Modelling the background distribution.
-9. Comparing data with simulated Higgs signal samples.
-10. Performing robustness and residual analyses.
+## Main Results
 
-## Preliminary Results
+- Selected diphoton events: 76,483.
+- Observed events in the 120–130 GeV region: 15,509.
+- Power-law background prediction: approximately 15,171.
+- Nominal excess over the power-law background: approximately 338 events.
+- Combined simulated signal yield in the 120–130 GeV region: approximately 365 events.
+- Weighted reconstructed simulated signal mass: approximately 124.96 GeV.
 
-The analysis selected 76,483 events in the diphoton invariant-mass range of 105–160 GeV.
+The estimated excess is sensitive to the choice of background model. The results are therefore interpreted cautiously.
 
-Two background parameterisations, exponential and power-law functions, were investigated. Their comparison demonstrates the importance of background modelling when estimating a possible signal contribution.
+## Scientific Limitations
 
-The analysis is educational and exploratory. It does not constitute an official ATLAS measurement or establish a Higgs boson discovery.
+This is an educational and exploratory analysis. The nominal excess-to-uncertainty ratio is not a formal discovery significance. The project does not constitute an official ATLAS measurement or establish a Higgs boson discovery.
 
 ## Repository Contents
 
-- `README.md` – Project documentation.
-- `*.ipynb` – Google Colab/Jupyter analysis notebook.
-- `*.pdf` – Technical report and project documentation.
-- `*.pptx` – Project presentation.
+- `Higgs_Boson_Reconstruction.ipynb` — Main analysis notebook.
+- `Higgs Boson Reconstruction Technical Report final.pdf` — Technical report.
+- `Background Model Comparison final.pdf` — Background-model comparison.
+- `Initial_Approach_final.pdf` — Initial project methodology.
+- `Higgs_Presentation_Revised.pptx` — Project presentation.
+- `requirements.txt` — Python dependencies.
+
+## Software
+
+Python, Google Colab, NumPy, Pandas, Matplotlib, SciPy, Uproot and Awkward Array.
 
 ## References
 
-1. CERN Open Data: https://opendata.cern.ch/
-2. ATLAS Open Data Documentation: https://atlas-open-data-docs.github.io/WoW/13tevdocjupyternotebooks/
-3. ATLAS Experiment: https://atlas.cern/
-   
-
-##Result summary
-Quantity	                                Result
-Selected diphoton events	                76,483
-Observed events in 120–130 GeV	          15,509
-Power-law background prediction	          15,171.49
-Excess over power-law background	        337.51
-Exponential background prediction	        15,669.80
-Excess over exponential background        −160.80
-Simulated signal yield in 120–130 GeV	    365.15
-Weighted reconstructed signal mass	      124.96 GeV
-Important interpretation:
-The estimated excess depends on the chosen background parameterisation. The difference between the exponential and power-law predictions is larger than the nominal excess obtained with the power-law model. Therefore, the observed excess should be interpreted cautiously and does not establish a Higgs boson discovery. 
+- CERN Open Data: https://opendata.cern.ch/
+- ATLAS Open Data documentation: https://atlas-open-data-docs.github.io/WoW/13tevdocjupyternotebooks/
+- ATLAS Experiment: https://atlas.cern/
 
 ## Acknowledgements
 
 This project uses publicly available ATLAS Open Data and educational resources provided by CERN and the ATLAS Collaboration.
-
----
-
-**Project:** Higgs Boson Reconstruction  
-**Channel:** H → γγ  
-**Collision energy:** 13 TeV
