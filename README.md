@@ -23,6 +23,47 @@ Dataset: https://opendata.cern.ch/record/atlas-15006
 
 The ROOT files are accessed through the analysis notebook and are not included in this repository.
 
+
+
+
+## Reproducibility and Execution Instructions
+
+The analysis is implemented in a Jupyter notebook and can be executed using Google Colab.
+
+### Requirements
+
+The project uses the following Python libraries:
+
+- NumPy
+- Pandas
+- Matplotlib
+- SciPy
+- Uproot
+- Awkward Array
+
+### Steps to Run the Analysis
+
+1. Open the analysis notebook (`Higgs__Boson__Reconstruction.ipynb`) from this GitHub repository.
+2. Open the notebook in Google Colab.
+3. Select a Python 3 runtime.
+4. Install the required libraries by running the following command in a code cell:
+
+```python
+!pip install numpy pandas matplotlib scipy uproot awkward
+```
+
+5. Execute the notebook cells sequentially, starting from the first cell.
+6. Follow the notebook's data-access instructions to obtain and load the required ATLAS ROOT files.
+7. Run the data selection, invariant-mass reconstruction, background fitting, simulated signal comparison and statistical analysis sections.
+
+### Data Availability
+
+The ATLAS ROOT data files are not stored directly in this GitHub repository. They must be accessed separately using the dataset references and data-loading instructions provided in the notebook.
+
+### Reproducibility Note
+
+The notebook contains the analysis workflow, selection criteria, calculations, plots and statistical studies. Results may depend on the exact dataset files, event selections, software environment and background-model assumptions used during execution.
+
 ## Methodology
 
 1. Import and inspect the ROOT data.
