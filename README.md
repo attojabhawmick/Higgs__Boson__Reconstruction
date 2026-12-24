@@ -69,6 +69,20 @@ The analysis is educational and exploratory. It does not constitute an official 
 1. CERN Open Data: https://opendata.cern.ch/
 2. ATLAS Open Data Documentation: https://atlas-open-data-docs.github.io/WoW/13tevdocjupyternotebooks/
 3. ATLAS Experiment: https://atlas.cern/
+   
+
+##Result summary
+Quantity	                                Result
+Selected diphoton events	                76,483
+Observed events in 120–130 GeV	          15,509
+Power-law background prediction	          15,171.49
+Excess over power-law background	        337.51
+Exponential background prediction	        15,669.80
+Excess over exponential background        −160.80
+Simulated signal yield in 120–130 GeV	    365.15
+Weighted reconstructed signal mass	      124.96 GeV
+Important interpretation:
+The estimated excess depends on the chosen background parameterisation. The difference between the exponential and power-law predictions is larger than the nominal excess obtained with the power-law model. Therefore, the observed excess should be interpreted cautiously and does not establish a Higgs boson discovery. 
 
 ## Acknowledgements
 
